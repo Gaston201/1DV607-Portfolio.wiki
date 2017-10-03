@@ -5,6 +5,7 @@
 * [changes.txt](https://github.com/Gaston201/1DV607-Portfolio/blob/master/changes.txt)
 
 ### Workshop 2
+* [Initial Submission](https://github.com/Gaston201/1DV607-Portfolio/wiki/WS2---Init)
 
 
 ### Workshop 3
