@@ -6,6 +6,6 @@
 
 ### Workshop 2
 * [Initial Submission](https://github.com/Gaston201/1DV607-Portfolio/wiki/WS2---Init)
-
+* [Final Submission](https://github.com/Gaston201/1DV607-Portfolio/wiki/WS2---Final)
 
 ### Workshop 3
