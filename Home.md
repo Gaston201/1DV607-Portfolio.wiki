@@ -9,3 +9,4 @@
 * [Final Submission](https://github.com/Gaston201/1DV607-Portfolio/wiki/WS2---Final)
 
 ### Workshop 3
+* [Submission](https://github.com/Gaston201/1DV607-Portfolio/wiki/WS3)
